@@ -1,0 +1,21 @@
+# Angular
+empleadosFrontend/node_modules/
+empleadosFrontend/dist/
+empleadosFrontend/.angular/
+
+# Spring Boot
+empleadosBackend/target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
